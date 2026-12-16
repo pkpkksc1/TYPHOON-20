@@ -6,8 +6,8 @@
   "note_ko": "내부 물류 판단용 위험도입니다. 공항 공식 결항/지연 기준이 아닙니다.",
   "attribution": "Powered by WeatherAPI.com",
   "source_updated_at_utc": {
-    "impact": "2026-12-15T05:35:30.954351+00:00",
-    "weather": "2026-12-15T05:35:32.868725+00:00"
+    "impact": "2026-12-16T01:02:55.143167+00:00",
+    "weather": "2026-12-16T01:02:56.211493+00:00"
   },
   "typhoon": {
     "number": "2620",
@@ -28,13 +28,13 @@
     "SUZHOU": {
       "code": "SUZHOU",
       "name_ko": "쑤저우",
-      "score": 28,
+      "score": 35,
       "risk": {
-        "level": "GREEN",
-        "emoji": "🟢",
-        "label_ko": "낮음"
+        "level": "YELLOW",
+        "emoji": "🟡",
+        "label_ko": "주의"
       },
-      "reason_ko": "태풍 최접근 685 km",
+      "reason_ko": "태풍 최접근 685 km / 최대 시간당 강수 2.29 mm",
       "typhoon": {
         "source": "JMA_DISTANCE_FALLBACK",
         "current_distance_km": 685,
@@ -45,30 +45,30 @@
       },
       "weather": {
         "source": "WeatherAPI.com",
-        "current_last_updated": "2026-12-15 13:30",
-        "current_rain_mm": 0.14,
-        "current_wind_mps": 3.8,
-        "max_72h_rain_mm": 0.99,
+        "current_last_updated": "2026-12-16 09:00",
+        "current_rain_mm": 1.48,
+        "current_wind_mps": 2.9,
+        "max_72h_rain_mm": 2.29,
         "max_72h_rain_time": "2026-12-16 08:00",
-        "max_72h_wind_mps": 4.1,
-        "max_72h_wind_time": "2026-12-15 01:00"
+        "max_72h_wind_mps": 4.9,
+        "max_72h_wind_time": "2026-12-18 14:00"
       },
       "score_detail": {
         "distance": 20,
-        "rain": 8,
+        "rain": 15,
         "wind": 0
       }
     },
     "PVG": {
       "code": "PVG",
       "name_ko": "푸동 국제공항",
-      "score": 28,
+      "score": 35,
       "risk": {
-        "level": "GREEN",
-        "emoji": "🟢",
-        "label_ko": "낮음"
+        "level": "YELLOW",
+        "emoji": "🟡",
+        "label_ko": "주의"
       },
-      "reason_ko": "태풍 최접근 643 km",
+      "reason_ko": "태풍 최접근 643 km / 최대 시간당 강수 2.29 mm",
       "typhoon": {
         "source": "JMA_DISTANCE_FALLBACK",
         "current_distance_km": 643,
@@ -79,17 +79,17 @@
       },
       "weather": {
         "source": "WeatherAPI.com",
-        "current_last_updated": "2026-12-15 13:30",
-        "current_rain_mm": 0.01,
-        "current_wind_mps": 3.8,
-        "max_72h_rain_mm": 1.36,
-        "max_72h_rain_time": "2026-12-16 11:00",
-        "max_72h_wind_mps": 3.9,
-        "max_72h_wind_time": "2026-12-15 14:00"
+        "current_last_updated": "2026-12-16 08:45",
+        "current_rain_mm": 2.29,
+        "current_wind_mps": 3.7,
+        "max_72h_rain_mm": 2.29,
+        "max_72h_rain_time": "2026-12-16 08:45",
+        "max_72h_wind_mps": 4.4,
+        "max_72h_wind_time": "2026-12-18 16:00"
       },
       "score_detail": {
         "distance": 20,
-        "rain": 8,
+        "rain": 15,
         "wind": 0
       }
     },
@@ -113,12 +113,12 @@
       },
       "weather": {
         "source": "WeatherAPI.com",
-        "current_last_updated": "2026-12-15 14:30",
-        "current_rain_mm": 0.0,
-        "current_wind_mps": 3.8,
-        "max_72h_rain_mm": 1.2,
+        "current_last_updated": "2026-12-16 10:00",
+        "current_rain_mm": 0.33,
+        "current_wind_mps": 4.6,
+        "max_72h_rain_mm": 1.36,
         "max_72h_rain_time": "2026-12-17 00:00",
-        "max_72h_wind_mps": 6.7,
+        "max_72h_wind_mps": 6.9,
         "max_72h_wind_time": "2026-12-17 13:00"
       },
       "score_detail": {
@@ -147,12 +147,12 @@
       },
       "weather": {
         "source": "WeatherAPI.com",
-        "current_last_updated": "2026-12-15 13:30",
-        "current_rain_mm": 0.01,
-        "current_wind_mps": 4.7,
-        "max_72h_rain_mm": 0.63,
+        "current_last_updated": "2026-12-16 08:45",
+        "current_rain_mm": 0.0,
+        "current_wind_mps": 3.6,
+        "max_72h_rain_mm": 0.67,
         "max_72h_rain_time": "2026-12-17 14:00",
-        "max_72h_wind_mps": 6.3,
+        "max_72h_wind_mps": 6.1,
         "max_72h_wind_time": "2026-12-16 14:00"
       },
       "score_detail": {
@@ -164,13 +164,13 @@
     "HAN": {
       "code": "HAN",
       "name_ko": "하노이 노이바이 국제공항",
-      "score": 8,
+      "score": 15,
       "risk": {
         "level": "GREEN",
         "emoji": "🟢",
         "label_ko": "낮음"
       },
-      "reason_ko": "특이 위험요소 낮음",
+      "reason_ko": "최대 시간당 강수 2.49 mm",
       "typhoon": {
         "source": "JMA_DISTANCE_FALLBACK",
         "current_distance_km": 1775,
@@ -181,17 +181,17 @@
       },
       "weather": {
         "source": "WeatherAPI.com",
-        "current_last_updated": "2026-12-15 12:30",
-        "current_rain_mm": 0.15,
-        "current_wind_mps": 1.9,
-        "max_72h_rain_mm": 1.69,
-        "max_72h_rain_time": "2026-12-16 04:00",
+        "current_last_updated": "2026-12-16 07:45",
+        "current_rain_mm": 0.21,
+        "current_wind_mps": 2.8,
+        "max_72h_rain_mm": 2.49,
+        "max_72h_rain_time": "2026-12-18 22:00",
         "max_72h_wind_mps": 3.0,
-        "max_72h_wind_time": "2026-12-16 19:00"
+        "max_72h_wind_time": "2026-12-16 04:00"
       },
       "score_detail": {
         "distance": 0,
-        "rain": 8,
+        "rain": 15,
         "wind": 0
       }
     },
@@ -215,12 +215,12 @@
       },
       "weather": {
         "source": "WeatherAPI.com",
-        "current_last_updated": "2026-12-15 13:30",
-        "current_rain_mm": 0.0,
-        "current_wind_mps": 4.1,
-        "max_72h_rain_mm": 0.22,
+        "current_last_updated": "2026-12-16 08:45",
+        "current_rain_mm": 0.03,
+        "current_wind_mps": 2.3,
+        "max_72h_rain_mm": 0.32,
         "max_72h_rain_time": "2026-12-17 14:00",
-        "max_72h_wind_mps": 6.1,
+        "max_72h_wind_mps": 5.9,
         "max_72h_wind_time": "2026-12-16 14:00"
       },
       "score_detail": {
@@ -234,13 +234,13 @@
     {
       "code": "SUZHOU_PVG_ICN",
       "name_ko": "쑤저우 → PVG → 한국",
-      "score": 28,
+      "score": 35,
       "risk": {
-        "level": "GREEN",
-        "emoji": "🟢",
-        "label_ko": "낮음"
+        "level": "YELLOW",
+        "emoji": "🟡",
+        "label_ko": "주의"
       },
-      "reason_ko": "쑤저우 낮음 (태풍 최접근 685 km)",
+      "reason_ko": "쑤저우 주의 (태풍 최접근 685 km / 최대 시간당 강수 2.29 mm)",
       "locations": [
         "SUZHOU",
         "PVG",
@@ -250,13 +250,13 @@
     {
       "code": "SUZHOU_PVG_HAN",
       "name_ko": "쑤저우 → PVG → 하노이",
-      "score": 28,
+      "score": 35,
       "risk": {
-        "level": "GREEN",
-        "emoji": "🟢",
-        "label_ko": "낮음"
+        "level": "YELLOW",
+        "emoji": "🟡",
+        "label_ko": "주의"
       },
-      "reason_ko": "쑤저우 낮음 (태풍 최접근 685 km)",
+      "reason_ko": "쑤저우 주의 (태풍 최접근 685 km / 최대 시간당 강수 2.29 mm)",
       "locations": [
         "SUZHOU",
         "PVG",
@@ -266,13 +266,13 @@
     {
       "code": "SUZHOU_PVG_CRK",
       "name_ko": "쑤저우 → PVG → 클락",
-      "score": 28,
+      "score": 35,
       "risk": {
-        "level": "GREEN",
-        "emoji": "🟢",
-        "label_ko": "낮음"
+        "level": "YELLOW",
+        "emoji": "🟡",
+        "label_ko": "주의"
       },
-      "reason_ko": "쑤저우 낮음 (태풍 최접근 685 km)",
+      "reason_ko": "쑤저우 주의 (태풍 최접근 685 km / 최대 시간당 강수 2.29 mm)",
       "locations": [
         "SUZHOU",
         "PVG",
@@ -282,13 +282,13 @@
     {
       "code": "SUZHOU_PVG_MNL",
       "name_ko": "쑤저우 → PVG → 마닐라",
-      "score": 28,
+      "score": 35,
       "risk": {
-        "level": "GREEN",
-        "emoji": "🟢",
-        "label_ko": "낮음"
+        "level": "YELLOW",
+        "emoji": "🟡",
+        "label_ko": "주의"
       },
-      "reason_ko": "쑤저우 낮음 (태풍 최접근 685 km)",
+      "reason_ko": "쑤저우 주의 (태풍 최접근 685 km / 최대 시간당 강수 2.29 mm)",
       "locations": [
         "SUZHOU",
         "PVG",
@@ -298,13 +298,13 @@
     {
       "code": "ICN_PVG",
       "name_ko": "한국 → PVG",
-      "score": 28,
+      "score": 35,
       "risk": {
-        "level": "GREEN",
-        "emoji": "🟢",
-        "label_ko": "낮음"
+        "level": "YELLOW",
+        "emoji": "🟡",
+        "label_ko": "주의"
       },
-      "reason_ko": "푸동 국제공항 낮음 (태풍 최접근 643 km)",
+      "reason_ko": "푸동 국제공항 주의 (태풍 최접근 643 km / 최대 시간당 강수 2.29 mm)",
       "locations": [
         "ICN",
         "PVG"
@@ -312,5 +312,5 @@
     }
   ],
   "data_changed": true,
-  "generated_at_utc": "2026-12-15T05:35:32.913521+00:00"
+  "generated_at_utc": "2026-12-16T01:02:56.265011+00:00"
 }
