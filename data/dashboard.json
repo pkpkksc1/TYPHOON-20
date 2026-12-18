@@ -2,18 +2,18 @@
   "source": "SBLC Typhoon Dashboard",
   "product": "Dashboard Summary",
   "parser_version": "8.72.0-GAENARI-NO-FLIGHT",
-  "generated_at_utc": "2026-12-18T19:42:06.753811+00:00",
+  "generated_at_utc": "2026-12-18T23:01:25.627821+00:00",
   "source_updated_at_utc": {
     "jma": "2026-11-12T02:53:11.264972+00:00",
-    "weather": "2026-12-18T19:42:06.640264+00:00",
-    "risk": "2026-12-18T19:42:06.692048+00:00"
+    "weather": "2026-12-18T23:01:25.525628+00:00",
+    "risk": "2026-12-18T23:01:25.570842+00:00"
   },
   "risk_meta": {
     "typhoon_reference_time": "2026-08-23T09:00:00+09:00",
     "jma_updated_at_utc": "2026-11-12T02:53:11.264972+00:00",
-    "weather_updated_at_utc": "2026-12-18T19:42:06.640264+00:00",
-    "impact_updated_at_utc": "2026-12-18T19:42:05.655650+00:00",
-    "risk_updated_at_utc": "2026-12-18T19:42:06.692048+00:00",
+    "weather_updated_at_utc": "2026-12-18T23:01:25.525628+00:00",
+    "impact_updated_at_utc": "2026-12-18T23:01:23.578302+00:00",
+    "risk_updated_at_utc": "2026-12-18T23:01:25.570842+00:00",
     "risk_version": "6.6-CURRENT-DISTANCE"
   },
   "typhoon": {
@@ -48,7 +48,7 @@
         "emoji": "🟡",
         "label_ko": "주의"
       },
-      "reason_ko": "태풍 최접근 685 km / 최대 시간당 강수 2.06 mm",
+      "reason_ko": "태풍 최접근 685 km / 최대 시간당 강수 2.01 mm",
       "current_distance_km": 685,
       "closest_distance_km": 685,
       "closest_time": "2026-08-23T09:00:00+09:00",
@@ -57,12 +57,12 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-19 03:30",
-        "rain_mm": 0.21,
-        "wind_mps": 4.5
+        "last_updated": "2026-12-19 06:45",
+        "rain_mm": 1.06,
+        "wind_mps": 5.3
       },
       "forecast_72h": {
-        "max_rain_mm": 2.06,
+        "max_rain_mm": 2.01,
         "max_rain_time": "2026-12-19 09:00",
         "max_wind_mps": 5.8,
         "max_wind_time": "2026-12-19 11:00"
@@ -84,9 +84,9 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-19 03:30",
-        "rain_mm": 0.12,
-        "wind_mps": 4.3
+        "last_updated": "2026-12-19 06:45",
+        "rain_mm": 0.36,
+        "wind_mps": 4.7
       },
       "forecast_72h": {
         "max_rain_mm": 1.09,
@@ -111,9 +111,9 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-19 04:30",
+        "last_updated": "2026-12-19 07:45",
         "rain_mm": 0.0,
-        "wind_mps": 4.0
+        "wind_mps": 3.8
       },
       "forecast_72h": {
         "max_rain_mm": 0.05,
@@ -138,7 +138,7 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-19 03:30",
+        "last_updated": "2026-12-19 06:45",
         "rain_mm": 0.0,
         "wind_mps": 2.4
       },
@@ -151,7 +151,7 @@
     },
     "HAN": {
       "name_ko": "하노이 노이바이 국제공항",
-      "score": 3,
+      "score": 8,
       "risk": {
         "emoji": "🟢",
         "label_ko": "낮음"
@@ -165,20 +165,20 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-19 02:30",
-        "rain_mm": 0.15,
-        "wind_mps": 2.7
+        "last_updated": "2026-12-19 06:00",
+        "rain_mm": 0.1,
+        "wind_mps": 3.4
       },
       "forecast_72h": {
-        "max_rain_mm": 0.35,
-        "max_rain_time": "2026-12-19 23:00",
-        "max_wind_mps": 6.3,
+        "max_rain_mm": 0.68,
+        "max_rain_time": "2026-12-20 01:00",
+        "max_wind_mps": 6.2,
         "max_wind_time": "2026-12-19 19:00"
       }
     },
     "CRK": {
       "name_ko": "클락 국제공항",
-      "score": 3,
+      "score": 8,
       "risk": {
         "emoji": "🟢",
         "label_ko": "낮음"
@@ -192,14 +192,14 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-19 03:30",
+        "last_updated": "2026-12-19 06:45",
         "rain_mm": 0.0,
-        "wind_mps": 1.0
+        "wind_mps": 1.4
       },
       "forecast_72h": {
-        "max_rain_mm": 0.19,
-        "max_rain_time": "2026-12-20 17:00",
-        "max_wind_mps": 4.8,
+        "max_rain_mm": 0.83,
+        "max_rain_time": "2026-12-20 14:00",
+        "max_wind_mps": 4.9,
         "max_wind_time": "2026-12-19 14:00"
       }
     }
@@ -213,7 +213,7 @@
         "emoji": "🟡",
         "label_ko": "주의"
       },
-      "reason_ko": "쑤저우 주의 (태풍 최접근 685 km / 최대 시간당 강수 2.06 mm)"
+      "reason_ko": "쑤저우 주의 (태풍 최접근 685 km / 최대 시간당 강수 2.01 mm)"
     },
     {
       "code": "SUZHOU_PVG_HAN",
@@ -223,7 +223,7 @@
         "emoji": "🟡",
         "label_ko": "주의"
       },
-      "reason_ko": "쑤저우 주의 (태풍 최접근 685 km / 최대 시간당 강수 2.06 mm)"
+      "reason_ko": "쑤저우 주의 (태풍 최접근 685 km / 최대 시간당 강수 2.01 mm)"
     },
     {
       "code": "SUZHOU_PVG_CRK",
@@ -233,7 +233,7 @@
         "emoji": "🟡",
         "label_ko": "주의"
       },
-      "reason_ko": "쑤저우 주의 (태풍 최접근 685 km / 최대 시간당 강수 2.06 mm)"
+      "reason_ko": "쑤저우 주의 (태풍 최접근 685 km / 최대 시간당 강수 2.01 mm)"
     },
     {
       "code": "SUZHOU_PVG_MNL",
@@ -243,7 +243,7 @@
         "emoji": "🟡",
         "label_ko": "주의"
       },
-      "reason_ko": "쑤저우 주의 (태풍 최접근 685 km / 최대 시간당 강수 2.06 mm)"
+      "reason_ko": "쑤저우 주의 (태풍 최접근 685 km / 최대 시간당 강수 2.01 mm)"
     },
     {
       "code": "ICN_PVG",
