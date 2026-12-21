@@ -2,18 +2,18 @@
   "source": "SBLC Typhoon Dashboard",
   "product": "Dashboard Summary",
   "parser_version": "8.72.0-GAENARI-NO-FLIGHT",
-  "generated_at_utc": "2026-12-21T05:21:17.954562+00:00",
+  "generated_at_utc": "2026-12-21T09:36:32.748118+00:00",
   "source_updated_at_utc": {
     "jma": "2026-11-12T02:53:11.264972+00:00",
-    "weather": "2026-12-21T05:21:17.824171+00:00",
-    "risk": "2026-12-21T05:21:17.875566+00:00"
+    "weather": "2026-12-21T09:36:32.617863+00:00",
+    "risk": "2026-12-21T09:36:32.670587+00:00"
   },
   "risk_meta": {
     "typhoon_reference_time": "2026-08-23T09:00:00+09:00",
     "jma_updated_at_utc": "2026-11-12T02:53:11.264972+00:00",
-    "weather_updated_at_utc": "2026-12-21T05:21:17.824171+00:00",
-    "impact_updated_at_utc": "2026-12-21T05:21:15.879352+00:00",
-    "risk_updated_at_utc": "2026-12-21T05:21:17.875566+00:00",
+    "weather_updated_at_utc": "2026-12-21T09:36:32.617863+00:00",
+    "impact_updated_at_utc": "2026-12-21T09:36:30.675963+00:00",
+    "risk_updated_at_utc": "2026-12-21T09:36:32.670587+00:00",
     "risk_version": "6.6-CURRENT-DISTANCE"
   },
   "typhoon": {
@@ -57,15 +57,15 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-21 13:15",
+        "last_updated": "2026-12-21 17:30",
         "rain_mm": 0.0,
-        "wind_mps": 1.6
+        "wind_mps": 1.0
       },
       "forecast_72h": {
-        "max_rain_mm": 0.04,
+        "max_rain_mm": 0.02,
         "max_rain_time": "2026-12-23 14:00",
-        "max_wind_mps": 3.8,
-        "max_wind_time": "2026-12-22 14:00"
+        "max_wind_mps": 3.4,
+        "max_wind_time": "2026-12-22 13:00"
       }
     },
     "PVG": {
@@ -84,15 +84,15 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-21 13:15",
+        "last_updated": "2026-12-21 17:30",
         "rain_mm": 0.0,
-        "wind_mps": 1.2
+        "wind_mps": 1.0
       },
       "forecast_72h": {
         "max_rain_mm": 0.11,
-        "max_rain_time": "2026-12-23 14:00",
-        "max_wind_mps": 3.4,
-        "max_wind_time": "2026-12-22 14:00"
+        "max_rain_time": "2026-12-23 10:00",
+        "max_wind_mps": 3.3,
+        "max_wind_time": "2026-12-21 00:00"
       }
     },
     "ICN": {
@@ -111,12 +111,12 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-21 14:15",
-        "rain_mm": 0.11,
-        "wind_mps": 2.3
+        "last_updated": "2026-12-21 18:30",
+        "rain_mm": 0.02,
+        "wind_mps": 1.0
       },
       "forecast_72h": {
-        "max_rain_mm": 0.26,
+        "max_rain_mm": 0.18,
         "max_rain_time": "2026-12-21 15:00",
         "max_wind_mps": 3.7,
         "max_wind_time": "2026-12-21 00:00"
@@ -138,15 +138,15 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-21 13:15",
-        "rain_mm": 0.01,
-        "wind_mps": 4.8
+        "last_updated": "2026-12-21 17:30",
+        "rain_mm": 0.03,
+        "wind_mps": 3.5
       },
       "forecast_72h": {
-        "max_rain_mm": 0.2,
-        "max_rain_time": "2026-12-23 11:00",
-        "max_wind_mps": 6.4,
-        "max_wind_time": "2026-12-22 14:00"
+        "max_rain_mm": 0.31,
+        "max_rain_time": "2026-12-21 16:00",
+        "max_wind_mps": 6.2,
+        "max_wind_time": "2026-12-22 12:00"
       }
     },
     "HAN": {
@@ -165,20 +165,20 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-21 12:15",
+        "last_updated": "2026-12-21 16:15",
         "rain_mm": 0.0,
-        "wind_mps": 2.5
+        "wind_mps": 1.0
       },
       "forecast_72h": {
-        "max_rain_mm": 0.08,
-        "max_rain_time": "2026-12-23 06:00",
+        "max_rain_mm": 0.07,
+        "max_rain_time": "2026-12-23 08:00",
         "max_wind_mps": 3.7,
         "max_wind_time": "2026-12-21 09:00"
       }
     },
     "CRK": {
       "name_ko": "클락 국제공항",
-      "score": 3,
+      "score": 8,
       "risk": {
         "emoji": "🟢",
         "label_ko": "낮음"
@@ -192,14 +192,14 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-21 13:15",
-        "rain_mm": 0.02,
-        "wind_mps": 5.1
+        "last_updated": "2026-12-21 17:30",
+        "rain_mm": 0.01,
+        "wind_mps": 4.0
       },
       "forecast_72h": {
-        "max_rain_mm": 0.04,
-        "max_rain_time": "2026-12-23 14:00",
-        "max_wind_mps": 6.3,
+        "max_rain_mm": 0.54,
+        "max_rain_time": "2026-12-21 14:00",
+        "max_wind_mps": 6.5,
         "max_wind_time": "2026-12-22 14:00"
       }
     }
