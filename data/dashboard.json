@@ -2,18 +2,18 @@
   "source": "SBLC Typhoon Dashboard",
   "product": "Dashboard Summary",
   "parser_version": "8.72.0-GAENARI-NO-FLIGHT",
-  "generated_at_utc": "2026-12-24T03:39:48.870351+00:00",
+  "generated_at_utc": "2026-12-24T10:08:09.045009+00:00",
   "source_updated_at_utc": {
     "jma": "2026-11-12T02:53:11.264972+00:00",
-    "weather": "2026-12-24T03:39:48.703776+00:00",
-    "risk": "2026-12-24T03:39:48.762459+00:00"
+    "weather": "2026-12-24T10:08:08.937628+00:00",
+    "risk": "2026-12-24T10:08:08.984179+00:00"
   },
   "risk_meta": {
     "typhoon_reference_time": "2026-08-23T09:00:00+09:00",
     "jma_updated_at_utc": "2026-11-12T02:53:11.264972+00:00",
-    "weather_updated_at_utc": "2026-12-24T03:39:48.703776+00:00",
-    "impact_updated_at_utc": "2026-12-24T03:39:45.607794+00:00",
-    "risk_updated_at_utc": "2026-12-24T03:39:48.762459+00:00",
+    "weather_updated_at_utc": "2026-12-24T10:08:08.937628+00:00",
+    "impact_updated_at_utc": "2026-12-24T10:08:06.994175+00:00",
+    "risk_updated_at_utc": "2026-12-24T10:08:08.984179+00:00",
     "risk_version": "6.6-CURRENT-DISTANCE"
   },
   "typhoon": {
@@ -43,7 +43,7 @@
   "locations": {
     "SUZHOU": {
       "name_ko": "쑤저우",
-      "score": 23,
+      "score": 28,
       "risk": {
         "emoji": "🟢",
         "label_ko": "낮음"
@@ -57,14 +57,14 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-24 11:30",
-        "rain_mm": 0.29,
-        "wind_mps": 3.1
+        "last_updated": "2026-12-24 18:00",
+        "rain_mm": 0.46,
+        "wind_mps": 3.8
       },
       "forecast_72h": {
-        "max_rain_mm": 0.38,
-        "max_rain_time": "2026-12-24 18:00",
-        "max_wind_mps": 6.6,
+        "max_rain_mm": 0.52,
+        "max_rain_time": "2026-12-24 20:00",
+        "max_wind_mps": 6.7,
         "max_wind_time": "2026-12-25 14:00"
       }
     },
@@ -84,15 +84,15 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-24 11:30",
-        "rain_mm": 0.65,
+        "last_updated": "2026-12-24 18:00",
+        "rain_mm": 0.08,
         "wind_mps": 2.9
       },
       "forecast_72h": {
-        "max_rain_mm": 0.69,
-        "max_rain_time": "2026-12-24 13:00",
+        "max_rain_mm": 1.15,
+        "max_rain_time": "2026-12-24 11:00",
         "max_wind_mps": 5.8,
-        "max_wind_time": "2026-12-25 13:00"
+        "max_wind_time": "2026-12-25 14:00"
       }
     },
     "ICN": {
@@ -111,14 +111,14 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-24 12:30",
+        "last_updated": "2026-12-24 19:00",
         "rain_mm": 0.0,
-        "wind_mps": 1.6
+        "wind_mps": 1.3
       },
       "forecast_72h": {
-        "max_rain_mm": 0.06,
-        "max_rain_time": "2026-12-25 02:00",
-        "max_wind_mps": 9.1,
+        "max_rain_mm": 0.14,
+        "max_rain_time": "2026-12-25 01:00",
+        "max_wind_mps": 9.0,
         "max_wind_time": "2026-12-25 15:00"
       }
     },
@@ -138,15 +138,15 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-24 11:30",
-        "rain_mm": 0.08,
-        "wind_mps": 2.6
+        "last_updated": "2026-12-24 18:00",
+        "rain_mm": 0.0,
+        "wind_mps": 4.2
       },
       "forecast_72h": {
-        "max_rain_mm": 0.08,
-        "max_rain_time": "2026-12-24 11:30",
+        "max_rain_mm": 0.16,
+        "max_rain_time": "2026-12-26 11:00",
         "max_wind_mps": 4.8,
-        "max_wind_time": "2026-12-24 16:00"
+        "max_wind_time": "2026-12-25 17:00"
       }
     },
     "HAN": {
@@ -165,12 +165,12 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-24 10:30",
+        "last_updated": "2026-12-24 17:00",
         "rain_mm": 0.0,
-        "wind_mps": 1.8
+        "wind_mps": 1.7
       },
       "forecast_72h": {
-        "max_rain_mm": 0.11,
+        "max_rain_mm": 0.05,
         "max_rain_time": "2026-12-25 04:00",
         "max_wind_mps": 5.1,
         "max_wind_time": "2026-12-25 10:00"
@@ -192,13 +192,13 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-24 11:30",
+        "last_updated": "2026-12-24 18:00",
         "rain_mm": 0.0,
-        "wind_mps": 3.4
+        "wind_mps": 2.5
       },
       "forecast_72h": {
-        "max_rain_mm": 0.41,
-        "max_rain_time": "2026-12-25 17:00",
+        "max_rain_mm": 0.26,
+        "max_rain_time": "2026-12-26 17:00",
         "max_wind_mps": 5.0,
         "max_wind_time": "2026-12-24 14:00"
       }
@@ -213,7 +213,7 @@
         "emoji": "🟢",
         "label_ko": "낮음"
       },
-      "reason_ko": "푸동 국제공항 낮음 (태풍 최접근 643 km)"
+      "reason_ko": "쑤저우 낮음 (태풍 최접근 685 km)"
     },
     {
       "code": "SUZHOU_PVG_HAN",
@@ -223,7 +223,7 @@
         "emoji": "🟢",
         "label_ko": "낮음"
       },
-      "reason_ko": "푸동 국제공항 낮음 (태풍 최접근 643 km)"
+      "reason_ko": "쑤저우 낮음 (태풍 최접근 685 km)"
     },
     {
       "code": "SUZHOU_PVG_CRK",
@@ -233,7 +233,7 @@
         "emoji": "🟢",
         "label_ko": "낮음"
       },
-      "reason_ko": "푸동 국제공항 낮음 (태풍 최접근 643 km)"
+      "reason_ko": "쑤저우 낮음 (태풍 최접근 685 km)"
     },
     {
       "code": "SUZHOU_PVG_MNL",
@@ -243,7 +243,7 @@
         "emoji": "🟢",
         "label_ko": "낮음"
       },
-      "reason_ko": "푸동 국제공항 낮음 (태풍 최접근 643 km)"
+      "reason_ko": "쑤저우 낮음 (태풍 최접근 685 km)"
     },
     {
       "code": "ICN_PVG",
