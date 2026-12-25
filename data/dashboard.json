@@ -2,18 +2,18 @@
   "source": "SBLC Typhoon Dashboard",
   "product": "Dashboard Summary",
   "parser_version": "8.72.0-GAENARI-NO-FLIGHT",
-  "generated_at_utc": "2026-12-25T15:06:51.761308+00:00",
+  "generated_at_utc": "2026-12-25T17:39:40.018038+00:00",
   "source_updated_at_utc": {
     "jma": "2026-11-12T02:53:11.264972+00:00",
-    "weather": "2026-12-25T15:06:51.630459+00:00",
-    "risk": "2026-12-25T15:06:51.683000+00:00"
+    "weather": "2026-12-25T17:39:39.867549+00:00",
+    "risk": "2026-12-25T17:39:39.929043+00:00"
   },
   "risk_meta": {
     "typhoon_reference_time": "2026-08-23T09:00:00+09:00",
     "jma_updated_at_utc": "2026-11-12T02:53:11.264972+00:00",
-    "weather_updated_at_utc": "2026-12-25T15:06:51.630459+00:00",
-    "impact_updated_at_utc": "2026-12-25T15:06:49.729786+00:00",
-    "risk_updated_at_utc": "2026-12-25T15:06:51.683000+00:00",
+    "weather_updated_at_utc": "2026-12-25T17:39:39.867549+00:00",
+    "impact_updated_at_utc": "2026-12-25T17:39:38.302527+00:00",
+    "risk_updated_at_utc": "2026-12-25T17:39:39.929043+00:00",
     "risk_version": "6.6-CURRENT-DISTANCE"
   },
   "typhoon": {
@@ -43,7 +43,7 @@
   "locations": {
     "SUZHOU": {
       "name_ko": "쑤저우",
-      "score": 28,
+      "score": 20,
       "risk": {
         "emoji": "🟢",
         "label_ko": "낮음"
@@ -57,20 +57,20 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-25 23:00",
+        "last_updated": "2026-12-26 01:30",
         "rain_mm": 0.0,
-        "wind_mps": 4.7
+        "wind_mps": 5.0
       },
       "forecast_72h": {
-        "max_rain_mm": 0.52,
-        "max_rain_time": "2026-12-25 00:00",
-        "max_wind_mps": 6.5,
-        "max_wind_time": "2026-12-25 12:00"
+        "max_rain_mm": 0.0,
+        "max_rain_time": "2026-12-26 01:30",
+        "max_wind_mps": 5.5,
+        "max_wind_time": "2026-12-26 14:00"
       }
     },
     "PVG": {
       "name_ko": "푸동 국제공항",
-      "score": 28,
+      "score": 20,
       "risk": {
         "emoji": "🟢",
         "label_ko": "낮음"
@@ -84,15 +84,15 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-25 23:00",
+        "last_updated": "2026-12-26 01:30",
         "rain_mm": 0.0,
-        "wind_mps": 5.2
+        "wind_mps": 5.1
       },
       "forecast_72h": {
-        "max_rain_mm": 0.61,
-        "max_rain_time": "2026-12-25 01:00",
-        "max_wind_mps": 6.1,
-        "max_wind_time": "2026-12-25 12:00"
+        "max_rain_mm": 0.0,
+        "max_rain_time": "2026-12-26 01:30",
+        "max_wind_mps": 5.1,
+        "max_wind_time": "2026-12-26 01:30"
       }
     },
     "ICN": {
@@ -111,9 +111,9 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-26 00:00",
+        "last_updated": "2026-12-26 02:30",
         "rain_mm": 0.0,
-        "wind_mps": 7.7
+        "wind_mps": 7.5
       },
       "forecast_72h": {
         "max_rain_mm": 0.62,
@@ -138,9 +138,9 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-25 23:00",
+        "last_updated": "2026-12-26 01:30",
         "rain_mm": 0.0,
-        "wind_mps": 2.1
+        "wind_mps": 2.0
       },
       "forecast_72h": {
         "max_rain_mm": 1.14,
@@ -151,7 +151,7 @@
     },
     "HAN": {
       "name_ko": "하노이 노이바이 국제공항",
-      "score": 3,
+      "score": 0,
       "risk": {
         "emoji": "🟢",
         "label_ko": "낮음"
@@ -165,13 +165,13 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-25 22:00",
+        "last_updated": "2026-12-26 00:30",
         "rain_mm": 0.0,
-        "wind_mps": 2.5
+        "wind_mps": 3.7
       },
       "forecast_72h": {
-        "max_rain_mm": 0.1,
-        "max_rain_time": "2026-12-25 04:00",
+        "max_rain_mm": 0.0,
+        "max_rain_time": "2026-12-26 00:30",
         "max_wind_mps": 5.7,
         "max_wind_time": "2026-12-26 11:00"
       }
@@ -192,15 +192,15 @@
       "trend_ko": "마지막 위치",
       "current_weather": {
         "source": "WeatherAPI.com",
-        "last_updated": "2026-12-25 23:00",
-        "rain_mm": 0.01,
+        "last_updated": "2026-12-26 01:30",
+        "rain_mm": 0.02,
         "wind_mps": 1.1
       },
       "forecast_72h": {
-        "max_rain_mm": 0.48,
-        "max_rain_time": "2026-12-25 17:00",
-        "max_wind_mps": 3.8,
-        "max_wind_time": "2026-12-27 13:00"
+        "max_rain_mm": 0.09,
+        "max_rain_time": "2026-12-26 11:00",
+        "max_wind_mps": 4.1,
+        "max_wind_time": "2026-12-28 14:00"
       }
     }
   },
@@ -208,7 +208,7 @@
     {
       "code": "SUZHOU_PVG_ICN",
       "name_ko": "쑤저우 → PVG → 한국",
-      "score": 28,
+      "score": 20,
       "risk": {
         "emoji": "🟢",
         "label_ko": "낮음"
@@ -218,7 +218,7 @@
     {
       "code": "SUZHOU_PVG_HAN",
       "name_ko": "쑤저우 → PVG → 하노이",
-      "score": 28,
+      "score": 20,
       "risk": {
         "emoji": "🟢",
         "label_ko": "낮음"
@@ -228,7 +228,7 @@
     {
       "code": "SUZHOU_PVG_CRK",
       "name_ko": "쑤저우 → PVG → 클락",
-      "score": 28,
+      "score": 20,
       "risk": {
         "emoji": "🟢",
         "label_ko": "낮음"
@@ -238,7 +238,7 @@
     {
       "code": "SUZHOU_PVG_MNL",
       "name_ko": "쑤저우 → PVG → 마닐라",
-      "score": 28,
+      "score": 20,
       "risk": {
         "emoji": "🟢",
         "label_ko": "낮음"
@@ -248,7 +248,7 @@
     {
       "code": "ICN_PVG",
       "name_ko": "한국 → PVG",
-      "score": 28,
+      "score": 20,
       "risk": {
         "emoji": "🟢",
         "label_ko": "낮음"
